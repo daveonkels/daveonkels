@@ -41,7 +41,7 @@ Of everything I’ve built, this is the one I’m most fond of. Muley is my iPho
 - 🖼️ **[Nano CLI Image Gen](https://github.com/daveonkels/nano-cli-image-gen)** - Bulk thumbnail generator CLI using Gemini and OpenAI image APIs
 - 🎬 **[Cinematic Taste Profile](https://github.com/daveonkels/cinematic-taste-profile)** - Personal microsite visualizing movie-watching data with D3.js
 - 🛰️ **[Stellarspin](https://github.com/daveonkels/stellarspin)** - Browser-based Interstellar-inspired docking simulator in three.js with a CRT-terminal HUD
-- 🔤 **[Fontdue](https://github.com/daveonkels/fontdue)** - A delicious way to explore and compare typefaces
+- 🔤 **[Type Tapas](https://github.com/daveonkels/typetapas)** - Preview and compare fonts in 20 layouts, from magazine spreads to dashboards
 - 🎛️ **[MCP Toggle](https://github.com/daveonkels/MCP-Toggle)** - MCP Server management scripts for Claude Code
 - 🍺 **[Homebrew Tap](https://github.com/daveonkels/homebrew-tap)** - Homebrew formulae for daveonkels projects
 
